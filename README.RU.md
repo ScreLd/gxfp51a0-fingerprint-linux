@@ -18,7 +18,7 @@
 ## 2. Автоматическое портирование и установка в одну команду
 Запускайте скрипт от **обычного пользователя** (**не** через `sudo` и не от `root`):
 
-    git clone https://github.com
+    git clone https://github.com/ScreLd/gxfp51a0-fingerprint-linux.git
     cd gxfp51a0-fingerprint-linux
     ./setup_fingerprint.py
 
