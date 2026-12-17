@@ -17,7 +17,7 @@ Native `libfprint` / `fprintd` fingerprint driver with **automatic GPIO pin disc
 ## 2. One-Command Auto-Port & Install
 Run as your **regular desktop user** (not `root`):
 
-    git clone https://github.com
+    git clone https://github.com/ScreLd/gxfp51a0-fingerprint-linux.git
     cd gxfp51a0-fingerprint-linux
     ./setup_fingerprint.py
 
