@@ -1,5 +1,7 @@
 # Goodix GXFP51A0 Fingerprint Driver for Linux (Honor MagicBook / Huawei MateBook)
 
+[**English**](README.md) · [**Русский**](README.RU.md)
+
 Native `libfprint` / `fprintd` fingerprint driver with **automatic GPIO pin discovery and self-patching** for **Honor MagicBook X14 (`HONOR NBR-WAX9`)** and compatible laptops equipped with the **Goodix Milan-SPI (`GXFP51A0` / `GF_ST411SEC_APP_14115`)** SPI sensor.
 
 ## Supported Linux Distributions
