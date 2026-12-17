@@ -1,0 +1,10 @@
+[Trigger]
+Operation = Install
+Operation = Upgrade
+Type = Package
+Target = plasma-desktop
+
+[Action]
+Description = GXFP51A0 KDE v12 integration quarantined (no automatic patch)...
+When = PostTransaction
+Exec = /usr/libexec/gxfp51a0-kde-lockscreen-integrate --apply
